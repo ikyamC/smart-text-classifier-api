@@ -33,23 +33,26 @@ La lógica está basada en reglas explicables, lo que permite trazabilidad y com
   "text": "Urgent payment error, user cannot login"
 }
 
-Respuesta
+```
+### Respuesta
 
+```json
 {
   "category": "incident",
   "priority": "high",
   "confidence": 0.9
 }
+```
 
 ## Ejecución local
 
 npm install
 npm run dev
 
-Enfoque
+## Enfoque
 
 Proyecto orientado a automatización de decisiones y procesamiento de texto como base para sistemas de IA a nivel junior.
 
-👤 Autor
+## 👤 Autor
 
-Maiky Andres Cardona Londoñoa
+**Maiky Andres Cardona Londoñoa**
